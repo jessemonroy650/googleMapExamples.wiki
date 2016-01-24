@@ -18,9 +18,9 @@ In the forums I am always reiterating this, today I decide to put some links tog
 5. **[The US house hounded by phone trackers](http://www.bbc.com/news/technology-35381320)** - BBC
 > Christina Lee and Michael Saba said an error is bringing both Android and iPhone device owners to their door, using a variety of phone networks.
 
-The police also targeted their home while searching for a missing person.
+> The police also targeted their home while searching for a missing person.
 
-Tracker technology is not as reliable as people believe, some experts warn.
+> Tracker technology is not as reliable as people believe, some experts warn.
 
 6. **[Why Are Smartphones Unreliable GPS Tracking Devices?](http://www.teamtrailways.com/why-are-smartphones-unreliable-gps-tracking-devices/)**
 > White paper (pdf) by Trailways team
