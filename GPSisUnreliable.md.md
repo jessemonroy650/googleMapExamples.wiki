@@ -3,19 +3,26 @@ Date: 2015-08-12
 
 In the forums I am always reiterating this, today I decide to put some links together to as evidence to this. Into Google I entered [GPS is unreliable](https://www.google.com/search?q=GPS+is+unreliable)
 
-1. **[GPS Evidence Too Unreliable For Legal Purposes](http://www.informationweek.com/location-services/gps-evidence-too-unreliable-for-legal-purposes/d/d-id/1079120?)**
+1. **[GPS Evidence Too Unreliable For Legal Purposes](http://www.informationweek.com/location-services/gps-evidence-too-unreliable-for-legal-purposes/d/d-id/1079120?)** Information Week
 > GPS devices can be easily jammed and their data can be spoofed, particularly when tied to cellular systems, experts argue.
 
-2. **[GPS Watch Can Be an Unreliable Running Partner](http://www.nytimes.com/2011/12/20/health/nutrition/gps-watches-may-not-track-runs-accurately.html?pagewanted=all&_r=0)**
+2. **[GPS Watch Can Be an Unreliable Running Partner](http://www.nytimes.com/2011/12/20/health/nutrition/gps-watches-may-not-track-runs-accurately.html?pagewanted=all&_r=0)** - NY times
 > It seems clear enough that a GPS watch is not very accurate, yet online runners? forums, like one at the Web site of Runners World, are filled with comments from confused athletes who rely on the devices. One poster, for example, ran a half marathon and wore a GPS watch that said the distance was 12.8 miles instead of 13.1.  
 
-3. **[GPS Trackers For 4,000 High-Risk Offenders Were Really Unreliable: California Officials](http://www.businessinsider.com.au/gps-tracking-flaws-california-criminals-2013-4)**
+3. **[GPS Trackers For 4,000 High-Risk Offenders Were Really Unreliable: California Officials](http://www.businessinsider.com.au/gps-tracking-flaws-california-criminals-2013-4)** - business insider
 > When officials began testing the anklets used to track 4,000 offenders in late 2011, they found a variety of problems: cracked cases, batteries that died early, and locations that were off by as much as three miles, according to the Times.
 
-4. **[Android GPS Location Speed Unreliable](http://stackoverflow.com/questions/11685842/android-gps-location-speed-unreliable)**
+4. **[Android GPS Location Speed Unreliable](http://stackoverflow.com/questions/11685842/android-gps-location-speed-unreliable)** - StackOverflow
 > I have worked on GPS hardware since more then 7 years now. The accuracy reading is also not 100% accurate. Manufacturers state accuracy along with the system used for measuring it. CEP, RMS, 2DRMS, and R95 are some of the systems.
 
-5. **[Why Are Smartphones Unreliable GPS Tracking Devices?](http://www.teamtrailways.com/why-are-smartphones-unreliable-gps-tracking-devices/)**
+5. **[The US house hounded by phone trackers](http://www.bbc.com/news/technology-35381320)** - BBC
+> Christina Lee and Michael Saba said an error is bringing both Android and iPhone device owners to their door, using a variety of phone networks.
+
+The police also targeted their home while searching for a missing person.
+
+Tracker technology is not as reliable as people believe, some experts warn.
+
+6. **[Why Are Smartphones Unreliable GPS Tracking Devices?](http://www.teamtrailways.com/why-are-smartphones-unreliable-gps-tracking-devices/)**
 > White paper (pdf) by Trailways team
 
 ## Sources of GPS signal errors ##
